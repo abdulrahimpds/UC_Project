@@ -1,0 +1,11 @@
+nohup: ignoring input
+[5/9] Training TSViT-ST run2...
+Traceback (most recent call last):
+  File "/vol/home/s4181794/UC_project/UC_Project/train_and_eval/segmentation_training_transf.py", line 8, in <module>
+    from utils.lr_scheduler import build_scheduler
+ModuleNotFoundError: No module named 'utils.lr_scheduler'
+[6/9] Training TSViT-ST run3...
+Traceback (most recent call last):
+  File "/vol/home/s4181794/UC_project/UC_Project/train_and_eval/segmentation_training_transf.py", line 8, in <module>
+    from utils.lr_scheduler import build_scheduler
+ModuleNotFoundError: No module named 'utils.lr_scheduler'

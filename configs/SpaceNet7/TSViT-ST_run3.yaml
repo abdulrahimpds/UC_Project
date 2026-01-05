@@ -22,7 +22,7 @@ DATASETS:
     dataset: "SpaceNet7"
     label_map:
     max_seq_len: 24
-    batch_size: 4  # spatial-first attention uses more memory
+    batch_size: 2 # spatial-first attention uses more memory 4_>8
     extra_data:
     num_workers: 4
 
@@ -30,7 +30,7 @@ DATASETS:
     dataset: "SpaceNet7"
     label_map:
     max_seq_len: 24
-    batch_size: 8  # reduced to avoid oom
+    batch_size: 4 # reduced to avoid oom 8 -> 16
     extra_data:
     num_workers: 4
 
@@ -38,7 +38,7 @@ DATASETS:
     dataset: "SpaceNet7"
     label_map:
     max_seq_len: 24
-    batch_size: 8  # reduced to avoid oom
+    batch_size: 4 # reduced to avoid oom 8 -> 16
     extra_data:
     num_workers: 4
 

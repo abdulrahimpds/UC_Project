@@ -18,7 +18,9 @@ from metrics.numpy_metrics import get_classification_metrics, get_per_class_loss
 from metrics.loss_functions import get_loss
 from utils.summaries import write_mean_summaries, write_class_summaries
 from data import get_loss_data_input
-
+# help against big memory usage
+# torch.cuda.empty_cache()
+# torch.cuda.synchronize()
 
 def train_and_evaluate(net, dataloaders, config, device, lin_cls=False):
 
